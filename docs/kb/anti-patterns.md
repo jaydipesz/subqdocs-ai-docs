@@ -1,4 +1,4 @@
-# SubQdocs — anti-patterns and forbidden patterns
+# SubQDocs — anti-patterns and forbidden patterns
 
 **Last reviewed:** 2026-03-31 · **Doc set:** 1
 

@@ -1,5 +1,5 @@
 ---
-description: SubQdocs frontend — API layer, routes registry, Redux, hooks, app shell
+description: SubQDocs frontend — API layer, routes registry, Redux, hooks, app shell
 globs:
   - subqdocs-frontend/src/api/**/*
   - subqdocs-frontend/src/constants/**/*

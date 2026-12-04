@@ -1,4 +1,4 @@
-# Cursor Task Planning Agent (SubQdocs)
+# Cursor Task Planning Agent (SubQDocs)
 
 **Last reviewed:** 2026-04-02 · **Doc set:** 1
 

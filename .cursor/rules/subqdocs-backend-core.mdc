@@ -1,5 +1,5 @@
 ---
-description: SubQdocs backend — app boot, config, common, middlewares, socket, tests
+description: SubQDocs backend — app boot, config, common, middlewares, socket, tests
 globs:
   - subqdocs-backend/src/common/**/*
   - subqdocs-backend/src/config/**/*
