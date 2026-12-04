@@ -1,4 +1,4 @@
-# AI-oriented documentation standards (SubQDocs)
+# AI-oriented documentation standards (SubQdocs)
 
 **Last reviewed:** 2026-04-01 · **Doc set:** 1
 

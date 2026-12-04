@@ -1,4 +1,4 @@
-# SubQDocs — knowledge base (`docs/kb/`)
+# SubQdocs — knowledge base (`docs/kb/`)
 
 **Last reviewed:** 2026-04-02 · **Doc set:** 1
 

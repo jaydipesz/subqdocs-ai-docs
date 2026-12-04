@@ -1,5 +1,5 @@
 ---
-description: SubQDocs frontend — shared components and assets
+description: SubQdocs frontend — shared components and assets
 globs:
   - subqdocs-frontend/src/components/**/*
   - subqdocs-frontend/src/assets/**/*

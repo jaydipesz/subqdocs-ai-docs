@@ -1,4 +1,4 @@
-# SubQDocs — Architecture
+# SubQdocs — Architecture
 
 High-level diagram and repository landmarks. Deep rules and stack detail live in the companion docs below.
 
@@ -16,7 +16,7 @@ High-level diagram and repository landmarks. Deep rules and stack detail live in
 
 ## System context
 
-SubQDocs is a **medical practice management platform**: AI visit notes (voice → Deepgram → LangGraph SOAP), scheduling, records, billing, prescriptions/labs/pathology, e-fax (Westfax), digital consent/intake, EHR sync (EMA, Optum), Stripe org billing, and calendar with recurrence.
+SubQdocs is a **medical practice management platform**: AI visit notes (voice → Deepgram → LangGraph SOAP), scheduling, records, billing, prescriptions/labs/pathology, e-fax (Westfax), digital consent/intake, EHR sync (EMA, Optum), Stripe org billing, and calendar with recurrence.
 
 ---
 

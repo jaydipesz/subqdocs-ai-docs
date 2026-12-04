@@ -1,4 +1,4 @@
-# SubQDocs — Frontend conventions
+# SubQdocs — Frontend conventions
 
 > **Parent:** [`../project/overview.md`](../project/overview.md) — Product, architecture, domain rules, never-do  
 > **Skills:** [`../../skills/INDEX.md`](../../skills/INDEX.md)

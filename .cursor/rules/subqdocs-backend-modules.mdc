@@ -1,5 +1,5 @@
 ---
-description: SubQDocs backend — feature modules (routes, controllers, validation, services)
+description: SubQdocs backend — feature modules (routes, controllers, validation, services)
 globs:
   - subqdocs-backend/src/modules/**/*
 alwaysApply: false

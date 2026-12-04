@@ -1,4 +1,4 @@
-# SubQDocs Skills Index
+# SubQdocs Skills Index
 
 **Project knowledge base:** architecture, stack conventions, per-app deep docs (`subqdocs-frontend`, `subqdocs-backend`), hooks, and maintenance rules live under **[`../kb/README.md`](../kb/README.md)**. Use that tree for *what/where*; use this index for *how-to* checklists.
 

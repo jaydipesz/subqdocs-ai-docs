@@ -1,4 +1,4 @@
-# SubQDocs — Project overview (shared)
+# SubQdocs — Project overview (shared)
 
 Shared engineering context — what crosses both sides of the system.  
 For stack-specific detail, use the dedicated files:
@@ -16,7 +16,7 @@ For stack-specific detail, use the dedicated files:
 
 # Product
 
-SubQDocs is a **medical practice management platform** for doctors and clinical staff. It unifies:
+SubQdocs is a **medical practice management platform** for doctors and clinical staff. It unifies:
 
 - **AI-powered visit note generation** — voice → Deepgram transcription → LangChain/LangGraph SOAP note
 - **Patient scheduling and management** — create, edit, track visits across statuses

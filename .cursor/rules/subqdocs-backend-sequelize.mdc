@@ -1,5 +1,5 @@
 ---
-description: SubQDocs backend — Sequelize (models, migrations, repositories, seeders)
+description: SubQdocs backend — Sequelize (models, migrations, repositories, seeders)
 globs:
   - subqdocs-backend/src/sequelize/**/*
 alwaysApply: false

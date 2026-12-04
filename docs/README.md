@@ -1,4 +1,4 @@
-# SubQDocs — workspace documentation
+# SubQdocs — workspace documentation
 
 **Last reviewed:** 2026-04-02 · **Doc set:** 1
 
@@ -12,7 +12,7 @@ Single entry for **engineering documentation** in this monorepo: what lives in `
 
 | Step | Open | Why |
 |------|------|-----|
-| 1 | [`kb/README.md`](./kb/README.md) | What SubQDocs is, architecture, stack conventions, links to per-app KB hubs (frontend, backend, voice). |
+| 1 | [`kb/README.md`](./kb/README.md) | What SubQdocs is, architecture, stack conventions, links to per-app KB hubs (frontend, backend, voice). |
 | 2 | [`kb/subqdocs-frontend/INDEX.md`](./kb/subqdocs-frontend/INDEX.md), [`kb/subqdocs-backend/INDEX.md`](./kb/subqdocs-backend/INDEX.md), or [`kb/subqdocs-voice-to-voice/INDEX.md`](./kb/subqdocs-voice-to-voice/INDEX.md) | Deep docs for the app you are changing (domains / modules / voice service). |
 | 3 | [`skills/INDEX.md`](./skills/INDEX.md) | Before a **concrete operation** (new route, S3 upload, socket, migration, …), load the matching numbered skill by trigger phrase. |
 | 4 | [`kb/maintenance.md`](./kb/maintenance.md) | After **structural** code changes, update the KB (and hooks inventory where relevant) in the same change set. |
